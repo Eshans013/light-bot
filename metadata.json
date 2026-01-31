@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Bot: Logic Quest",
+  "description": "An educational puzzle game where players learn programming logic by commanding a robot to light up tiles on a 2D grid. Features AI-powered level generation and tutoring.",
+  "requestFramePermissions": []
+}
